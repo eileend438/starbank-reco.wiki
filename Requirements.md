@@ -28,20 +28,19 @@
 
 ## Диаграмма вариантов использования
 
-```mermaid
 flowchart LR
   Manager((Менеджер))
   User((Пользователь))
   Bot((Телеграм))
   Ext((Внешняя система))
 
-  subgraph "StarBank Reco"
-    A[Управление правилами<br/>(POST/GET/DELETE /rule)]
-    B[Получить рекомендации<br/>(GET /recommendation/{userId})]
-    C[Статистика правил<br/>(GET /rule/stats)]
-    D[Сброс кэша<br/>(POST /management/clear-caches)]
-    E[Инфо сервиса<br/>(GET /management/info)]
-    F[Бот /recommend &lt;name&gt;]
+  subgraph StarBankReco [StarBank Reco]
+    A[Управление правилами — POST/GET/DELETE /rule]
+    B[Получить рекомендации — GET /recommendation/{userId}]
+    C[Статистика правил — GET /rule/stats]
+    D[Сброс кэша — POST /management/clear-caches]
+    E[Инфо сервиса — GET /management/info]
+    F[Бот — /recommend &lt;name&gt;]
   end
 
   Manager --> A
@@ -51,3 +50,4 @@ flowchart LR
   User --> B
   Bot --> F
   F --> B
+
