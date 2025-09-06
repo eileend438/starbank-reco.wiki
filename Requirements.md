@@ -28,6 +28,8 @@
 
 ## Диаграмма вариантов использования
 
+
+```mermaid
 flowchart LR
   Manager((Менеджер))
   User((Пользователь))
@@ -36,11 +38,11 @@ flowchart LR
 
   subgraph StarBankReco [StarBank Reco]
     A[Управление правилами — POST/GET/DELETE /rule]
-    B[Получить рекомендации — GET /recommendation/{userId}]
+    B[Получить рекомендации — GET /recommendation/:userId]
     C[Статистика правил — GET /rule/stats]
     D[Сброс кэша — POST /management/clear-caches]
     E[Инфо сервиса — GET /management/info]
-    F[Бот — /recommend &lt;name&gt;]
+    F[Бот — /recommend <name>]
   end
 
   Manager --> A
@@ -50,4 +52,8 @@ flowchart LR
   User --> B
   Bot --> F
   F --> B
+
+
+```
+
 
