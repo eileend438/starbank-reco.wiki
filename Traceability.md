@@ -54,22 +54,22 @@ Blocked — ждём внешнюю зависимость/решение.
 User Stories
 | ID   | Требование | Issue | PR | Статус |
 |------|------------|----------|-------|--------|
-| USR-1 | GET /recommendation/{userId} — получить рекомендации | #?? | #PR?? | Done/… |
-| USR-2 | Управление правилами: POST/GET/DELETE /rule | #?? | #PR?? | Done/… |
-| USR-3 | Телеграм-бот `/recommend <Имя Фамилия>` | #?? | #PR?? | Done/… |
-| USR-4 | Статистика GET /rule/stats и сброс POST /management/clear-caches | #?? | #PR?? | Done/… |
-| USR-5 | Информация о сервисе GET /management/info | #?? | #PR?? | Done/… |
+| USR-1 | GET /recommendation/{userId} — получить рекомендации | #4 | #PR5 | Done/… |
+| USR-2 | Управление правилами: POST/GET/DELETE /rule | #6 | #PR7 | Done/… |
+| USR-3 | Телеграм-бот `/recommend <Имя Фамилия>` | #8 | #PR9 | Done/… |
+| USR-4 | Статистика GET /rule/stats и сброс POST /management/clear-caches | #10 | #PR11 | Done/… |
+| USR-5 | Информация о сервисе GET /management/info | #12 | #PR13 | Done/… |
 
 
 Нефункциональные требования (NFR)
 | ID   | Требование | Issue | PR | Статус |
 |------|------------|----------|-------|--------|
-| NFR-1 |Производительность: RPS ≥ 50, p95 < 300 мс	| #?? |	#PR??	|…|
-| NFR-2	| Надёжность API: корректные коды/сообщения ошибок |	#??	| #PR??	|…|
-|NFR-3	|Тестирование: юнит/интеграционные тесты, CI	|#??	| #PR??	|…|
-|NFR-4	|Данные: Liquibase-миграции, отдельная БД правил	|#??	| #PR??	|…|
-|NFR-5	|Кеширование: Caffeine/Spring Cache + ручной сброс	| #??	|#PR??	|…|
-|NFR-6	|Документация: OpenAPI/Swagger, Wiki, README	|#??	|#PR??	|…|
+| NFR-1 |Производительность: RPS ≥ 50, p95 < 300 мс	| #14 |	#PR15	|…|
+| NFR-2	| Надёжность API: корректные коды/сообщения ошибок |	#16	| #PR17	|…|
+|NFR-3	|Тестирование: юнит/интеграционные тесты, CI	|#18	| #PR19	|…|
+|NFR-4	|Данные: Liquibase-миграции, отдельная БД правил	|#20	| #PR21	|…|
+|NFR-5	|Кеширование: Caffeine/Spring Cache + ручной сброс	| #22	|#PR23	|…|
+|NFR-6	|Документация: OpenAPI/Swagger, Wiki, README	|#24	|#PR25	|…|
 
 
 Шаблон задачи (Issue template)
